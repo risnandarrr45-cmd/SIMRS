@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ringkasan Masuk Keluar RS</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>SIMRS</h2>
+
+<a href="dashboard.html">Dashboard</a>
+<a href="pasien.html">Pendaftaran Pasien</a>
+<a href="ringkasan.html">Isi Ringkasan</a>
+<a href="hasil.html">Hasil Ringkasan</a>
+<a href="login.html">Logout</a>
+
+</div>
+
+<div class="content">
+
+<h2>Ringkasan Masuk Keluar RS</h2>
+
+<form onsubmit="simpanRingkasan(event)">
+
+<label>Pilih Pasien</label>
+<select id="pasienList"></select>
+
+<label>Diagnosa Utama</label>
+<textarea id="diagnosaUtama"></textarea>
+
+<label>Diagnosa Sekunder</label>
+<textarea id="diagnosaSekunder"></textarea>
+
+<label>Tindakan</label>
+<textarea id="tindakan"></textarea>
+
+<label>Riwayat Alergi</label>
+<input type="text" id="alergi">
+
+<label>Tanggal Masuk</label>
+<input type="date" id="tglMasuk">
+
+<label>Tanggal Keluar</label>
+<input type="date" id="tglKeluar">
+
+<label>Nama Dokter</label>
+<input type="text" id="dokter">
+
+<button type="submit">Simpan Ringkasan</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

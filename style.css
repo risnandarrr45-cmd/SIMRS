@@ -1,0 +1,145 @@
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+width:200px;
+height:100vh;
+background:linear-gradient(purple,blue);
+position:fixed;
+padding:20px;
+color:white;
+}
+
+.sidebar a{
+display:block;
+color:white;
+text-decoration:none;
+margin:10px 0;
+}
+
+.sidebar a:hover{
+background:white;
+color:black;
+padding:5px;
+}
+
+/* CONTENT */
+
+.content{
+margin-left:220px;
+padding:20px;
+}
+
+/* FORM */
+
+form{
+max-width:900px;
+}
+
+form label{
+display:block;
+margin-top:10px;
+font-weight:bold;
+}
+
+form input,
+form select,
+form textarea{
+width:100%;
+padding:6px;
+margin-top:5px;
+margin-bottom:10px;
+border:1px solid #ccc;
+border-radius:4px;
+}
+
+/* BUTTON */
+
+button{
+padding:8px 15px;
+background:purple;
+color:white;
+border:none;
+cursor:pointer;
+border-radius:4px;
+}
+
+button:hover{
+background:#6a0dad;
+}
+
+/* TABEL */
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+table th,
+table td{
+border:1px solid #ccc;
+padding:8px;
+text-align:left;
+}
+
+/* KERTAS LAPORAN */
+
+.kertas{
+width:900px;
+margin:auto;
+background:white;
+padding:30px;
+border:1px solid #ccc;
+}
+
+/* HEADER RS */
+
+.header{
+display:flex;
+align-items:center;
+gap:20px;
+}
+
+.logo{
+width:80px;
+}
+
+.judul{
+text-align:center;
+flex:1;
+}
+
+/* DATA ROW */
+
+.row{
+display:flex;
+justify-content:space-between;
+margin-top:10px;
+}
+
+.col{
+width:48%;
+}
+
+/* PRINT */
+
+@media print{
+
+.sidebar{
+display:none;
+}
+
+.content{
+margin:0;
+}
+
+button{
+display:none;
+}
+
+}

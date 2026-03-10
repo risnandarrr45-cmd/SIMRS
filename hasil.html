@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Hasil Ringkasan Pasien</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="script.js"></script>
+
+</head>
+
+
+<body onload="tampilRingkasanDetail()">
+
+
+<div class="sidebar">
+
+<h2>SIMRS</h2>
+
+<a href="dashboard.html">Dashboard</a>
+<a href="pasien.html">Pendaftaran Pasien</a>
+<a href="ringkasan.html">Isi Ringkasan</a>
+<a href="hasil.html">Hasil Ringkasan</a>
+<a href="login.html">Logout</a>
+
+</div>
+
+
+
+<div class="content">
+
+<h2>Hasil Ringkasan</h2>
+
+<button onclick="window.print()" class="btn">Cetak</button>
+
+
+<div class="kertas">
+
+
+<div class="header">
+
+<img src="logo.jpeg" class="logo">
+
+
+<div class="judul">
+
+<h3>RINGKASAN RIWAYAT MASUK & KELUAR RS</h3>
+
+<p>POLITEKNIK PIKSI GANESHA BANDUNG</p>
+
+<p>Jl. Gatot Subroto No.301, Bandung</p>
+
+</div>
+
+</div>
+
+
+<hr>
+
+
+<h3>Identitas Pasien</h3>
+
+
+<div class="row">
+
+<div class="col">
+
+<p>Nama : <span id="nama"></span></p>
+<p>No RM : <span id="rm"></span></p>
+<p>NIK : <span id="nik"></span></p>
+<p>Alamat : <span id="alamat"></span></p>
+
+</div>
+
+
+<div class="col">
+
+<p>Tanggal Lahir : <span id="tgl"></span></p>
+<p>Jenis Kelamin : <span id="jk"></span></p>
+<p>Agama : <span id="agama"></span></p>
+<p>Telepon : <span id="telp"></span></p>
+
+</div>
+
+</div>
+
+
+<hr>
+
+
+<h3>Administratif & Perawatan</h3>
+
+
+<div class="row">
+
+<div class="col">
+
+<p>Tanggal Masuk : <span id="tglMasuk"></span></p>
+
+<p>Diagnosa Utama : <span id="diagnosaUtama"></span></p>
+
+<p>Diagnosa Sekunder : <span id="diagnosaSekunder"></span></p>
+
+</div>
+
+
+<div class="col">
+
+<p>Tanggal Keluar : <span id="tglKeluar"></span></p>
+
+<p>Tindakan : <span id="tindakan"></span></p>
+
+<p>Dokter : <span id="dokter"></span></p>
+
+</div>
+
+</div>
+
+
+<hr>
+
+<p>Alergi : <span id="alergi"></span></p>
+
+
+</div>
+
+</div>
+
+
+</body>
+
+</html>

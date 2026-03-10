@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Pendaftaran Pasien</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="script.js"></script>
+
+</head>
+
+
+<body onload="tampilPasien()">
+
+
+<div class="sidebar">
+
+<h2>SIMRS</h2>
+
+<a href="dashboard.html">Dashboard</a>
+<a href="pasien.html">Pendaftaran Pasien</a>
+<a href="ringkasan.html">Isi Ringkasan</a>
+<a href="hasil.html">Hasil Ringkasan</a>
+<a href="login.html">Logout</a>
+
+</div>
+
+
+
+<div class="content">
+
+<h2>Pendaftaran Pasien</h2>
+
+
+<form onsubmit="simpanPasien(event)">
+
+<label>NIK</label>
+<input type="text" id="nik">
+
+<label>No Rekam Medis</label>
+<input type="text" id="rm">
+
+<label>Nama Pasien</label>
+<input type="text" id="nama">
+
+<label>Tempat Lahir</label>
+<input type="text" id="tempat">
+
+<label>Tanggal Lahir</label>
+<input type="date" id="tgl">
+
+<label>Jenis Kelamin</label>
+
+<select id="jk">
+<option>Laki-laki</option>
+<option>Perempuan</option>
+</select>
+
+<label>Agama</label>
+<input type="text" id="agama">
+
+<label>Alamat</label>
+<textarea id="alamat"></textarea>
+
+<label>No Telepon</label>
+<input type="text" id="telp">
+
+<br>
+
+<button type="submit">Simpan</button>
+
+</form>
+
+
+
+<h3>Daftar Pasien</h3>
+
+<table>
+
+<tr>
+
+<th>NIK</th>
+<th>No RM</th>
+<th>Nama</th>
+<th>Tempat Lahir</th>
+<th>Tanggal Lahir</th>
+<th>Jenis Kelamin</th>
+<th>Agama</th>
+<th>Telepon</th>
+
+</tr>
+
+<tbody id="tabelPasien"></tbody>
+
+</table>
+
+
+</div>
+
+
+</body>
+
+</html>
